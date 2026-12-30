@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feirão digital do moacir</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <a class="marca" href="index.html">Feirão digital do moacir</a>
+    <div class="acoes">
+      <button id="btn-tema" class="btn-icone" type="button" aria-label="Alternar tema">🌙</button>
+    </div>
+  </header>
+
+  <section class="entrada">
+    <div class="entrada-texto">
+      <span class="selo">Uma seleção de produtos, roupas e artesanatos revisados e feitos pelos alunos e prontos para ganhar um novo dono.</span>
+      <h1>Feirão do tio moa</h1>
+      <p>Veja o catálogo, escolha o que quiser e pague pelo Pix. A entrega é feita na sua sala.</p>
+      <ul class="beneficios">
+        <li>✋ Feito à mão pelos alunos e variedades</li>
+        <li>💳 Pagamento pelo Pix</li>
+        <li>🏫 Entrega na sua sala</li>
+      </ul>
+    </div>
+
+    <div class="entrada-cards">
+
+  <div class="card-form entrada-login">
+    <h2>Já tenho conta</h2>
+    <p class="ajuda">Entre com o e-mail e a senha que você criou.</p>
+    <form id="form-login">
+      <input type="email" id="email" placeholder="E-mail" required>
+      <input type="password" id="senha" placeholder="Senha" required>
+      <button type="submit">Entrar</button>
+      <p class="erro" id="erro"></p>
+    </form>
+  </div>
+
+    <div class="card-form entrada-cadastro">
+      <h2>Primeira vez aqui?</h2>
+      <p class="ajuda">Crie sua conta de cliente e escolha a sua senha. Ela será usada para entrar nas próximas vezes.</p>
+      <input type="email" id="cadastro-email" placeholder="Seu e-mail" required>
+      <input type="password" id="cadastro-senha" placeholder="Crie sua senha (mín. 6 caracteres)" required>
+      <button type="button" id="btn-cadastrar" class="btn-secundario">Criar conta de cliente</button>
+      <p class="erro" id="erro-cadastro"></p>
+    </div>
+
+   </div>
+  </div>
+  </section>
+
+  <section class="como-funciona">
+    <h2>Como funciona</h2>
+    <div class="passos">
+      <div class="passo">
+        <span>1</span>
+        <h3>Escolha</h3>
+        <p>Navegue pelo catálogo ou pesquise o que procura.</p>
+      </div>
+      <div class="passo">
+        <span>2</span>
+        <h3>Pague pelo Pix</h3>
+        <p>Copie a chave do vendedor e faça o pagamento.</p>
+      </div>
+      <div class="passo">
+        <span>3</span>
+        <h3>Envie seus dados</h3>
+        <p>Informe nome, sala e série pelo WhatsApp do vendedor.</p>
+      </div>
+      <div class="passo">
+        <span>4</span>
+        <h3>Receba na sala</h3>
+        <p>O vendedor entrega o produto na sua sala.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="rodape">
+    <span>Feirão digital do moacir</span>
+    <span>© 2026 · Projeto escolar</span>
+  </footer>
+
+  <script type="module" src="js/auth.js"></script>
+  <script type="module" src="js/tema.js"></script>
+</body>
+</html>
